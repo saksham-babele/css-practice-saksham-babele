@@ -148,3 +148,18 @@ h3 {
     box-sizing: border-box; 
 }   
 /*.about (class) beats h2 (element) Between equal selectors, the later rule wins. */ 
+
+#container{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+    width: auto;        
+    max-width: 100%;
+    margin: 0;
+    width:auto;
+    gap: var(--spacing-md);
+    flex-basis:20rem;
+    flex-wrap:wrap;
+    
+
+}
