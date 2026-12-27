@@ -82,6 +82,7 @@ p::before{
     content:url("avatar.png");
     font-size:20px;
     line-height:50px;
+    
 }
 section{
     max-width: 90%;
@@ -90,6 +91,7 @@ section{
     margin-top:35px;
     box-shadow: var(--shadow-card);
     background-color: var(--color-surface);
+    width: calc(100% - 2rem);
 }
 a:hover {
     color: var(--color-primary);
@@ -112,6 +114,7 @@ tr:nth-child(even) {
 h2, h3 {
      font-family: Arial, sans-serif;
      letter-spacing: 0.1rem;
+     
  }  
 #contact input { 
     padding: 8px; 
@@ -146,6 +149,7 @@ h3 {
 } 
 *::before { 
     box-sizing: border-box; 
+    
 }   
 /*.about (class) beats h2 (element) Between equal selectors, the later rule wins. */ 
 
@@ -242,4 +246,10 @@ img {
 @media (prefers-reduced-motion: reduce) {
     section:not(#container) { transition: none; }
     section:not(#container):hover { transform: none; }
+}
+#skills::before {          /* absolute */
+    content: "✦";
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
 }
