@@ -190,3 +190,22 @@ nav {
         flex-direction: row;
     }
 }
+about { max-width: 100%; }
+header > section, header > #container { width: 100%; }
+img, input, select, textarea { max-width: 100%; }
+img { height: auto; }
+#container > section { flex: 1 1 20rem; margin: 0; }
+#container::after { content: none; }
+
+#skills ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    grid-template-rows: auto;
+    gap: var(--spacing-md);
+    align-items: center;
+}
+#skills li {
+    min-width: 0;
+    border: 0.125rem solid var(--color-primary);   /* shows each grid box */
+    padding: var(--spacing-sm);
+}
