@@ -177,3 +177,16 @@ nav {
     gap: var(--spacing-sm);
 }
 
+@media (min-width: 37.5em) {
+    header {
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    header > section {
+        width: 100%;
+        max-width: 100%;
+    }
+    nav {
+        flex-direction: row;
+    }
+}
